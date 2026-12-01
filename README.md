@@ -1,8 +1,8 @@
-# Tiny Checkers Engine
+# tiny-checkers-engine
 
-[![make.fun](https://img.shields.io/badge/make.fun-tiny--checkers--01--run--20261201-blue)](https://make.fun/c/tiny-checkers-01-run-20261201)
-[![GitHub](https://img.shields.io/badge/github-Batsy437%2Ftiny--checkers--engine-green)](https://github.com/Batsy437/tiny-checkers-engine)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Batsy437/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Batsy437/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A 4 KB Python checkers engine (8x8 English draughts) for the make.fun
 Tiny Checkers Engine competition. It plays the house ladder through the
@@ -17,7 +17,12 @@ node budget (never a clock), so every trial replays deterministically.
 - `LICENSE` — MIT
 - `.makefun/owner.json` — payout wallet claim
 
-## Run
+## Run it
 
-`python3 main.py` with `MAKEFUN_ENV_URL` set; it plays every game of
-the trial and exits when the env reports the trial done.
+```sh
+MAKEFUN_ENV_URL=<env-url> python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
