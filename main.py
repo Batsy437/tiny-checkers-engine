@@ -91,9 +91,9 @@ def R(b,w,c):
  global N,D
  m=G(b,w)
  if len(m)==1:return m[0]
- n=sum(p>0 for p in b);D=6000 if n<=6 else 10000 if n<=10 else 16000
+ n=sum(p>0 for p in b);D=20000 if n<=10 else 32000
  f=m[0];N=0
- for d in range(1,13):
+ for d in range(1,15):
   try:
    m.sort(key=lambda z:z!=f);a=-10**9;g=f
    for i,z in enumerate(m):
